@@ -1,0 +1,3 @@
+--- REPORTE DE RENDIMIENTO EMPRESARIAL ---
+Ventas Totales Históricas: $881.00
+Monto Promedio por Transacción: $125.86
