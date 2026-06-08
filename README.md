@@ -5,3 +5,4 @@
 * **Dataset Utilizado:** Registro de Ventas de Estructura Comercial Simulado
 
 * **Estado del Proyecto:** Validado e integrado con éxito bajo estándares ágiles.
+* Actualización final del informe.
